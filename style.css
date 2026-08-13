@@ -29,3 +29,32 @@ line-height: 1.5;
     border-radius: 15px;
     border: 2px solid;
 }
+.name{
+      font-family: "Galindo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.overv{
+      font-family: "Exo 2", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.jop{
+          font-family: "Exo 2", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.born{
+          font-family: "Exo 2", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;    
+}
+.dead{
+             font-family: "Exo 2", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;   
+}
