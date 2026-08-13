@@ -22,8 +22,8 @@ body{
 line-height: 1.5;
 
 }
-#firstimg{
-    width: 200px;
+.firstimg{
+    width: clamp(100px, 20vw , 150px);
     float: right;
     margin: 10px;
     border-radius: 15px;
